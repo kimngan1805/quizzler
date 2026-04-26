@@ -1,0 +1,26 @@
+2025-11-29 15:42:56.036: [INFO] VisibilityChanged: 0
+2025-11-29 15:42:56.108: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.109: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.110: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.111: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.112: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.114: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.115: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.116: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.117: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.118: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.119: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.129: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-11-29 15:42:56.129: [INFO] OnDoneLoading sync enabled: 0
+2025-11-29 15:42:56.206: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2025-11-29 15:42:56.526: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 15:42:56.530: [INFO] Primary account changed.
+2025-11-29 15:42:56.530: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2025-11-29 15:42:56.534: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 15:42:57.272: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2025-11-29 15:43:11.970: [INFO] BookmarkNodeAdded, ABU: 0
+2025-11-29 15:43:12.408: [INFO] Sync initialization duration: 15038ms
+2025-11-29 15:44:49.601: [INFO] VisibilityChanged: 0
+2025-11-29 15:44:49.655: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2025-11-29 15:44:49.655: [INFO] OnDoneLoading sync enabled: 1
+2025-11-29 15:45:02.480: [INFO] Sync initialization duration: 7276ms
